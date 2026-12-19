@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: workline-api
+    env: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: MOCK_TOOLS_MODE
+        value: local_log
+      - key: LLM_PROVIDER
+        value: none
+      - key: DATABASE_URL
+        fromDatabase:
+          name: workline-db
+          property: connectionString
+      - key: CORS_ORIGINS
+        sync: false
+
+databases:
+  - name: workline-db
+    databaseName: workline
+    user: workline_user
+    plan: free

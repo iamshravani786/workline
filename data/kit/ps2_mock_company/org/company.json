@@ -1,0 +1,13 @@
+{
+ "company": "Meridian Components Pvt Ltd (fictional)",
+ "employees": 120,
+ "departments": [
+  "Engineering",
+  "IT",
+  "Finance",
+  "Procurement",
+  "HR",
+  "Operations",
+  "Admin"
+ ]
+}

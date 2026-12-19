@@ -1,0 +1,9 @@
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/routers/__pycache__/
+backend/tests/
+backend/tools_log.jsonl
+frontend/node_modules/
+.pytest_cache/
+data/ps2_mock_company_kit.zip
+.env

@@ -1,0 +1,11 @@
+id,name,category,status,note
+V01,Sahyadri Office Supplies,office,approved,
+V02,TechNova Systems,it_hardware,approved,
+V03,Karnataka Furniture Works,furniture,approved,
+V04,CloudDesk Software,software,approved,
+V05,Greenleaf Stationers,office,approved,
+V06,QuickFix Electricals,maintenance,approved,
+V07,BlueRiver Logistics,logistics,approved,
+V08,Apex IT Traders,it_hardware,blacklisted,Delivered counterfeit parts in 2025
+V09,Shree Ganesh Traders,office,pending_onboarding,Documents incomplete
+V10,DataSafe Analytics,software,approved,Needs IT security review for employee data

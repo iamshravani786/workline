@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #f6f1e7;
+    color: #132642;
+    font-family: 'Inter', 'Manrope', 'DM Sans', system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Subtle warm scrollbars */
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f6f1e7;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d0c1a8;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #b8a588;
+  }
+}
+
+/* Clear enterprise typographic hierarchy */
+@layer components {
+  .wl-page-title {
+    @apply font-display text-[28px] lg:text-[32px] font-extrabold tracking-tight text-[#0F2340] leading-tight;
+  }
+  .wl-page-subtitle {
+    @apply mt-1.5 text-[14px] text-[#4B5E7A] leading-relaxed max-w-2xl;
+  }
+  .wl-section-title {
+    @apply font-display text-[17px] font-bold tracking-tight text-[#0F2340];
+  }
+  .wl-card-title {
+    @apply text-[15px] font-semibold text-[#132642];
+  }
+  .wl-label {
+    @apply block text-[12px] font-semibold text-[#334A69] mb-1.5;
+  }
+  .wl-input {
+    @apply w-full rounded-lg border border-[#D8CBB4] bg-[#FBF8F2] px-3.5 py-2.5 text-[14px] text-[#132642] placeholder:text-[#8B97A8] transition focus:border-[#0F2340] focus:bg-[#FFFDF9] focus:outline-none focus:ring-2 focus:ring-[#0F2340]/10;
+  }
+}
+
+.wl-card {
+  background-color: #fffdf9;
+  border: 1px solid #dfd3be;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(15, 35, 64, 0.04);
+}
+
+.wl-panel {
+  background-color: #f3ece0;
+  border: 1px solid #e2d7c4;
+  border-radius: 10px;
+}
+
+/* React Flow theme adjustments */
+.react-flow__controls {
+  box-shadow: 0 2px 6px rgba(15, 35, 64, 0.08) !important;
+  border: 1px solid #dfd3be !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+.react-flow__controls-button {
+  background: #fffdf9 !important;
+  color: #132642 !important;
+  border-bottom: 1px solid #e2d7c4 !important;
+}
+.react-flow__controls-button:hover {
+  background: #f3ece0 !important;
+}
+.react-flow__attribution {
+  display: none !important;
+}
