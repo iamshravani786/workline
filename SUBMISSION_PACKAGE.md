@@ -162,12 +162,14 @@ Command: `cd frontend && npm run build` (`tsc -b && vite build`)
 
 ## 12. Team Contribution Declaration
 
-> **Action for Submission:** Confirm or update member rows below if this is a multi-member team submission.
+> **Action for Submission:** Replace the `TBD` fields below with each member's GitHub profile/email, specific contribution area, and agreed share (%) totaling **100%**.
 
-| Member Name | Email / ID | Contribution Area | Share (%) |
+| Member Name | Email / GitHub | Contribution Area | Share (%) |
 |---|---|---|---:|
-| Shravani Yadav | `iamshravani786@gmail.com` | Project direction, requirements, verification, GitHub & Vercel deployment management | 100% *(adjust if team)* |
-| *[Add teammate if applicable]* | *[email / ID]* | *[e.g., Frontend / Backend / QA / Pitch]* | *[0%]* |
+| Shravani Yadav | `iamshravani786@gmail.com` · [github.com/iamshravani786](https://github.com/iamshravani786) | Project direction, requirements, verification, GitHub & Vercel deployment management | TBD |
+| Disha Raikar | *TBD (added as GitHub collaborator)* | *TBD* | TBD |
+| Katyani Kumari | *TBD* | *TBD* | TBD |
+| Safanaaz Hadagali | *TBD* | *TBD* | TBD |
 
 ---
 
