@@ -1,6 +1,6 @@
 # WORKLINE — Final Submission Package
 
-*Checklist items 1–7 and 9–13 (Item 8: Demo video excluded as requested).*
+*Complete checklist items 1–13.*
 
 ---
 
@@ -81,7 +81,8 @@ Full architecture diagrams (high-level component flow and strict sequential gate
 
 ## 8. Demo Video
 
-*(Excluded as requested in submission review instructions.)*
+- **Release Page:** [WORKLINE demo Video (`v1.0-demo`)](https://github.com/iamshravani786/workline/releases/tag/v1.0-demo)
+- **Direct Video Download:** [`CB26-055_Offgrid_Demo_video.mp4`](https://github.com/iamshravani786/workline/releases/download/v1.0-demo/CB26-055_Offgrid_Demo_video.mp4) *(354.6 MB)*
 
 ---
 
