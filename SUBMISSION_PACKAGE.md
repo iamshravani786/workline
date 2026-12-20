@@ -162,14 +162,13 @@ Command: `cd frontend && npm run build` (`tsc -b && vite build`)
 
 ## 12. Team Contribution Declaration
 
-> **Action for Submission:** Replace the `TBD` fields below with each member's GitHub profile/email, specific contribution area, and agreed share (%) totaling **100%**.
-
 | Member Name | Email / GitHub | Contribution Area | Share (%) |
 |---|---|---|---:|
-| Shravani Yadav | `iamshravani786@gmail.com` · [github.com/iamshravani786](https://github.com/iamshravani786) | Project direction, requirements, verification, GitHub & Vercel deployment management | TBD |
-| Disha Raikar | *TBD (added as GitHub collaborator)* | *TBD* | TBD |
-| Katyani Kumari | *TBD* | *TBD* | TBD |
-| Safanaaz Hadagali | *TBD* | *TBD* | TBD |
+| Shravani Yadav | `iamshravani786@gmail.com` · [github.com/iamshravani786](https://github.com/iamshravani786) | Project direction, requirement analysis, system integration, testing, GitHub repository management and Vercel deployment. | 30% |
+| Disha Raikar | [github.com/Disha-r26](https://github.com/Disha-r26) | Team coordination, frontend development, dashboard UI, responsive interface design and user interaction workflows. | 25% |
+| Katyani Kumari | [github.com/katyanikumari7-sys](https://github.com/katyanikumari7-sys) | Database design and management, data modelling, inventory and workforce records, data validation and frontend integration. | 20% |
+| Safanaaz Hadagali | [github.com/safa897](https://github.com/safa897) | Backend development, API integration, authentication, role-based access, workflow processing and server-side functionality. | 25% |
+| **Total** | | | **100%** |
 
 ---
 
